@@ -25,6 +25,36 @@
     }
   },
 
+  "Baked Apple": {
+    "ingredients": {
+      "apple": 240,
+      "cinnamon": 4,
+      "sugar": 25
+    },
+    "instruction": [
+      "1) Peel and core and cut apples in thin slices.",
+      "2) Arrange apples on a tray coated with cookin oil spray and sprinkle the cinnamon+sugar mix evenly over them."
+    ],
+    "subrecipes": {
+      "baked apple paste": {
+        "ingredients": {
+          "cinnamon": 2,
+          "brown sugar": 200,
+          "flour": 90,
+          "butter": 113
+        },
+        "instruction": [
+          "1) Mix the dry ingredients.",
+          "2) Melt the butter and mix with the dry ingredients.",
+          "3) Spread thin on paqrchment paper.",
+          "4) preheat convection overn to 350ºF.",
+          "5) add the apples and cover with the thin baked apple paste layer.",
+          "6) bake for 30 minutes." 
+        ]
+      }
+    }
+  },
+
   "Basil": {
     "ingredients": {
       "white mix": 3920,
