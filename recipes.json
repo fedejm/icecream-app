@@ -32,8 +32,10 @@
       "sugar": 25
     },
     "instruction": [
-      "1) Peel and core and cut apples in thin slices.",
-      "2) Arrange apples on a tray coated with cookin oil spray and sprinkle the cinnamon+sugar mix evenly over them."
+      "1) Coat tray with a layer of butter.",
+      "2) Sprinkle the cinnamon+sugar mix evenly over the tray.",
+      "3) Peel and core and cut apples in thin slices.",
+      "4) Arrange apples on the tray ."
     ],
     "subrecipes": {
       "baked apple paste": {
@@ -49,7 +51,7 @@
           "3) Spread thin on paqrchment paper.",
           "4) preheat convection overn to 350ºF.",
           "5) add the apples and cover with the thin baked apple paste layer.",
-          "6) bake for 30 minutes." 
+          "6) bake for 20 minutes." 
         ]
       }
     }
