@@ -214,28 +214,23 @@
     "subrecipes": {}
   },
 
-  "Cramberry Jam": {
+  
+"Cramberry Jam": {
     "ingredients": {
-      "creanberries": 520,
-      "sugar": 210,
-      "orange juice": 130,
-      "water": 130
+        "creanberries": 520,
+        "sugar": 210,
+        "orange juice": 130,
+        "water": 130
     },
     "instruction": [
-      "1) Mix water, sugar and OJ.",
-      "2) add the crenberries and mash them.",
-      "3) cook at mid temp until the sugar is dissolved.",
-      "4) Raise the temp and cook until it reaches 220ºF ."
+        "1) Mix water, sugar and OJ.",
+        "2) add the crenberries and mash them.",
+        "3) cook at mid temp until the sugar is dissolved.",
+        "4) Raise the temp and cook until it reaches 220ºF."
     ],
-    "subrecipes": {
-      
-        },
-        "instruction": [
-          
-        ]
-      }
-    }
-  },
+    "subrecipes": {}
+},
+,
 
   "Creame Cheese": {
     "ingredients": {
