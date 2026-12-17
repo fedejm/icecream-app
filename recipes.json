@@ -569,6 +569,18 @@
     }
   },
 
+  "Kiwi Sorbet": {
+    "ingredients": {
+      "water": 1208,
+      "kiwi": 2500,
+      "pectin": 18,
+      "lemon": 250,
+      "sugar": 1025
+    },
+    "instruction": [],
+    "subrecipes": {}
+  },
+
   "Malted Milk":
    { "ingredients": {
       "milk": 1988,
